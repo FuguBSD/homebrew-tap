@@ -1,8 +1,8 @@
 class Fugu < Formula
   desc "OpenBSD-style daemon utilities for Perl"
   homepage "https://lib.fugubsd.org/"
-  url "https://github.com/FuguBSD/Fugu/releases/download/v0.5.7/Fugu-0.5.7.tar.gz"
-  sha256 "52f999c148fdc610514b7ad81b3318f617b4bbc9ce9799d7bcafc857be8c08a0"
+  url "https://github.com/FuguBSD/Fugu/releases/download/v0.5.8/Fugu-0.5.8.tar.gz"
+  sha256 "893e207daef0dc51be5fe2bf20b048dd3ca8cb5619bfd95792e85c8aedc7dae6"
   license "ISC"
 
   depends_on "perl"
