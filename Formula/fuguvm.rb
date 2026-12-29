@@ -1,8 +1,8 @@
 class Fuguvm < Formula
   desc "Install and manage OpenBSD virtual machines under QEMU"
   homepage "https://vm.fugubsd.org/"
-  url "https://github.com/FuguBSD/FuguVM/releases/download/v0.3.1/App-FuguVM-0.3.1.tar.gz"
-  sha256 "27682e5dd5c0b9bd0e7b362f2841c46a152aebd10d54e10905c3547113057e8d"
+  url "https://github.com/FuguBSD/FuguVM/releases/download/v0.4.0/App-FuguVM-0.4.0.tar.gz"
+  sha256 "739412d69ef53bf409e34295376763a3d96ff524bf37f47d1cf95958580dafe7"
   license "ISC"
 
   depends_on "expect"
