@@ -161,7 +161,11 @@ class Fuguvm < Formula
 
     system "perl", "Makefile.PL", "INSTALL_BASE=#{libexec}"
     system "make", "install"
-    man1.install "man/fuguvm/fuguvm.1"
+    # A glob for each section names no page, so the formula holds
+    # when a release adds a page.
+    man1.install Dir["man/fuguvm/*.1"]
+    man5.install Dir["man/fuguvm/*.5"]
+    man7.install Dir["man/fuguvm/*.7"]
     bin.install Dir[libexec/"bin/*"]
     bin.env_script_all_files(libexec/"bin", PERL5LIB: ENV["PERL5LIB"])
   end
